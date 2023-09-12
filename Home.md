@@ -5,10 +5,10 @@
 `tar xzf Python-3.8.12.tgz
 cd Python-3.8.12
 `
-3.配置和编译Python
+3. 配置和编译Python
 `./configure --prefix=$HOME/python-3.8.12 --with-openssl=/usr/include/openssl
 make
 `
-4.安装Python
+4. 安装Python
 `make install
 `
