@@ -15,6 +15,18 @@
 * 将chem移动到WRFV3文件夹中  
 `mv chem WRFV3/`  
 * 解压WPS后得到WPS文件夹  
-`tar -xzvf WPSV3.9.1.TAR.gz`
+`tar -xzvf WPSV3.9.1.TAR.gz`  
+2. build libraries
+* 在wrf-chem文件夹内创建Build_WRF文件夹  
+`mkdir Build_WRF`
+* 进入Build_WRF文件夹  
+`cd Build_WRF`  
+* 在Build_WRF文件夹内下创建LIBRARIES文件夹  
+`mkdir LIBRARIES`  
+* 进入在LIBRARIES文件夹  
+`cd LIBRARIES`  
+在LIBRARIES文件夹内下载WRF-Chem所需的第三方库  
+  
+
 
 
