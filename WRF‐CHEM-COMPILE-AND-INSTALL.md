@@ -16,6 +16,8 @@
 `mv chem WRFV3/`  
 * 解压WPS后得到WPS文件夹  
 `tar -xzvf WPSV3.9.1.TAR.gz`  
+* 解压geog_high_res_mandatory.tar.gz后得到WPS_GEOG文件夹  
+`tar xzvf geog_high_res_mandatory.tar.gz`  
 2. build libraries
 * 在wrf-chem文件夹内创建Build_WRF文件夹  
 `mkdir Build_WRF`
@@ -33,7 +35,7 @@
 `wget https://www2.mmm.ucar.edu/wrf/OnLineTutorial/compile_tutorial/tar_files/libpng-1.2.50.tar.gz`    
 `wget https://www2.mmm.ucar.edu/wrf/OnLineTutorial/compile_tutorial/tar_files/zlib-1.2.11.tar.gz`     
 * 设置临时环境变量  
-`export DIR=/your_dir/wrf-chem/Build_WRF/LIBRARIES`  
+`export DIR=/_**your_dir**_/wrf-chem/Build_WRF/LIBRARIES`  
 `export CC=gcc`  
 `export CXX=g++`  
 `export FC=gfortran`  
@@ -51,7 +53,8 @@
 `export WRF_CHEM=1`  
 `export WRF_KPP=1`  
 `export FLEX_LIB_DIR=$DIR/flex/lib`  
-`export YACC='usr/bin/yacc -d'`  
+`export YACC='/usr/bin/yacc -d'`  
+* 解压，编译、安装netcdf
 
   
 
