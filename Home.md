@@ -58,3 +58,23 @@ make
 `cd ~`
 `vim /.bashrc`
 `export PATH=$HOME/python-3.8.12/bin`
+
+
+
+
+# wrf-chem
+
+## zlib
+`./configure --prefix=${DIR}/zlib`
+
+## hdf5
+`./configure --with-zlib=${ZLIB} --prefix=${HDF5} --enable-hl`
+
+## netcdf-c
+`CPPFLAGS='-I${HDF5}/include -I${ZLIB}/include' LDFLAGS='-L${HDF5}/lib -L${ZLIB}/lib' ./configure --prefix=${NETCDF}`
+
+## netcdf-fortran
+`CPPFLAGS=-I${NETCDF}/include LDFLAGS=-L${NETCDF}/lib ./configure --prefix=${NETCDF}`
+
+## mpich
+`./configure --prefix=${DIR}/mpich`
