@@ -67,21 +67,33 @@ make
 ## env
 `
 export DIR=/wind1/home/liuy2593/wrf4.0/Build_WRF/libs_intel
+
 export CC=icc
+
 export CXX=icpc
+
 export FC=ifort
+
 export FCFLAGS=-m64
+
 export F77=ifort
+
 export FFLAGS=-m64
 
 export ZLIB=$DIR/zlib
+
 export HDF5=$DIR/hdf5
+
 export LD_LIBRARY_PATH=$HDF5/lib:$LD_LIBRARY_PATH
 
 export PATH=$DIR/netcdf/bin:$PATH
+
 export NETCDF=$DIR/netcdf
+
 export LD_LIBRARY_PATH=$NETCDF/lib:$LD_LIBRARY_PATH
+
 export NETCDF_LIB=$NETCDF/lib:$NETCDF_LIB
+
 export NETCDF_INC=$NETCDF/include:$NETCDF_INC
 
 export PATH=$DIR/mpich/bin:$PATH
