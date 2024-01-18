@@ -114,3 +114,10 @@ export PATH=$DIR/mpich/bin:$PATH
 
 ## mpich
 `./configure --prefix=${DIR}/mpich`
+
+## libpng
+`./configure --prefix=${DIR}/libpng LDFLAGS="-L${ZLIB}/lib -lz"`
+
+## yacc
+
+## flex
