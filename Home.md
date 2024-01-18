@@ -74,7 +74,7 @@ export FCFLAGS=-m64
 export F77=ifort  
 export FFLAGS=-m64  
 
-# netcdf  
+#netcdf  
 export PATH=$DIR/netcdf/bin:$PATH  
 export NETCDF=$DIR/netcdf  
 export LD_LIBRARY_PATH=$NETCDF/lib:$LD_LIBRARY_PATH  
@@ -102,7 +102,7 @@ export LD_LIBRARY_PATH=$JASPER/lib:$LD_LIBRARY_PATH
 export JASPERLIB=$JASPER/lib  
 export JASPERINC=$JASPER/include  
 
-# yacc  
+#yacc  
 export YACC="$DIR/yacc/bin/yacc -d"  
 
 #flex  
