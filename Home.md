@@ -67,37 +67,55 @@ make
 ## env
 `
 export DIR=/wind1/home/liuy2593/wrf4.0/Build_WRF/libs_intel
-
 export CC=icc
-
 export CXX=icpc
-
 export FC=ifort
-
 export FCFLAGS=-m64
-
 export F77=ifort
-
 export FFLAGS=-m64
 
-export ZLIB=$DIR/zlib
-
-export HDF5=$DIR/hdf5
-
-export LD_LIBRARY_PATH=$HDF5/lib:$LD_LIBRARY_PATH
-
+# netcdf
 export PATH=$DIR/netcdf/bin:$PATH
-
 export NETCDF=$DIR/netcdf
-
 export LD_LIBRARY_PATH=$NETCDF/lib:$LD_LIBRARY_PATH
-
 export NETCDF_LIB=$NETCDF/lib:$NETCDF_LIB
-
 export NETCDF_INC=$NETCDF/include:$NETCDF_INC
 
+#mpich
 export PATH=$DIR/mpich/bin:$PATH
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$DIR/mpich/lib
 
+#zlib
+export ZLIB=$DIR/zlib
+
+#hdf5
+export HDF5=$DIR/hdf5
+export LD_LIBRARY_PATH=$HDF5/lib:$LD_LIBRARY_PATH
+
+#libpng
+export LIBPNG=$DIR/libpng
+
+#Jasper
+export JASPER=$DIR/jasper
+export PATH=$JASPER/bin:$PATH
+export LD_LIBRARY_PATH=$JASPER/lib:$LD_LIBRARY_PATH
+export JASPERLIB=$JASPER/lib
+export JASPERINC=$JASPER/include
+
+# yacc
+export YACC="$DIR/yacc/bin/yacc -d"
+
+#flex
+export FLEX="$DIR/flex/bin/flex"
+export FLEX_LIB_DIR=$DIR/flex/lib
+export PATH=$DIR/flex/bin:$PATH
+export LD_LIBRARY_PATH=$DIR/flex/lib:$LD_LIBRARY_PATH
+
+#wrf chem
+export WRF_EM_CORE=1
+export WRF_NMM_CORE=0
+export WRF_CHEM=1
+export WRF_KPP=1
 `
 
 ## zlib
@@ -121,3 +139,7 @@ export PATH=$DIR/mpich/bin:$PATH
 ## yacc
 
 ## flex
+
+## compile
+./configure
+15,1
