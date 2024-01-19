@@ -139,9 +139,10 @@ export WRF_KPP=1
 ## japser  
 `./configure --prefix=$DIR/jasper`
 
-## yacc
-
-## flex
+## byacc
+`./configure --prefix=$DIR/yacc`
+## flex  
+`./configure --prefix=$DIR/flex`
 
 ## compile
 ./configure
