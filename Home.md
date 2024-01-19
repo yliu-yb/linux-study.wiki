@@ -136,6 +136,9 @@ export WRF_KPP=1
 ## libpng
 `./configure --prefix=${DIR}/libpng LDFLAGS="-L${ZLIB}/lib -lz"`
 
+## japser  
+`./configure --prefix=$DIR/jasper`
+
 ## yacc
 
 ## flex
