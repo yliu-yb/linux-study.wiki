@@ -122,7 +122,7 @@ export WRF_KPP=1
 `./configure --prefix=${DIR}/zlib`
 
 ## hdf5
-`./configure --with-zlib=${ZLIB} --prefix=${HDF5} --enable-hl`
+`./configure --with-zlib=${ZLIB} --prefix=${HDF5} --enable-fortran --enable-fortran2003 --enable-hl`
 
 ## netcdf-c
 `CPPFLAGS='-I${HDF5}/include -I${ZLIB}/include' LDFLAGS='-L${HDF5}/lib -L${ZLIB}/lib' ./configure --prefix=${NETCDF}`
